@@ -86,8 +86,8 @@ footer button{background:none;border:0;padding:0;text-decoration:underline;curso
   </header>
   <main>
     <h1 class="vh">plain</h1>
-    <label class="vh" for="q" data-t="search">Search projects</label>
-    <input class="search" id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search projects">
+    <label class="vh" for="q" >Search websites</label>
+    <input class="search" id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search websites">
     <div class="bar">
       <span id="count" aria-live="polite"></span>
       <span class="views" role="group" aria-label="View">
@@ -125,7 +125,7 @@ footer button{background:none;border:0;padding:0;text-decoration:underline;curso
 <noscript><p style="padding:16px">plain needs JavaScript. All projects are also on <a href="https://github.com/brknue/claude">GitHub</a>.</p></noscript>
 <script>/* plain — interface text. English is the fallback for any missing key. */
 window.PLAIN_I18N = {
-  en: { n_openmaps: "Uses open services for maps, routing, weather, place search and train connections (OpenStreetMap, BRouter, Open-Meteo, Photon, Overpass, Transitous), only when you use them; each can be turned off. Trips stay in your browser.", n_foodlookup: "Looks up branded and unknown foods on Open Food Facts, a free database with millions of products. Only food names are sent; you can turn it off.", n_ondevice: "Optional on-device AI: you are warned first; it downloads a model (about 1–2 GB) once and needs WebGPU. Your food text stays on your device.", n_lookup: "Search words go to Wikipedia; links are read through Jina Reader. The optional AI downloads a model (about 1 GB) and needs WebGPU.", _n: 'English', search: 'Search projects', list: 'List', grid: 'Grid', dark: 'Dark mode', light: 'Light mode', count: '{n} projects', count1: '1 project', none: 'No project matches your search.', all: 'All',
+  en: { n_openmaps: "Uses open services for maps, routing, weather, place search and train connections (OpenStreetMap, BRouter, Open-Meteo, Photon, Overpass, Transitous), only when you use them; each can be turned off. Trips stay in your browser.", n_foodlookup: "Looks up branded and unknown foods on Open Food Facts, a free database with millions of products. Only food names are sent; you can turn it off.", n_ondevice: "Optional on-device AI: you are warned first; it downloads a model (about 1–2 GB) once and needs WebGPU. Your food text stays on your device.", n_lookup: "Search words go to Wikipedia; links are read through Jina Reader. The optional AI downloads a model (about 1 GB) and needs WebGPU.", _n: 'English', search: 'Search websites', list: 'List', grid: 'Grid', dark: 'Dark mode', light: 'Light mode', count: '{n} projects', count1: '1 project', none: 'No project matches your search.', all: 'All',
     open: 'Open in browser', html: 'Download HTML', zip: 'Download all files (.zip)', github: 'View on GitHub', share: 'Copy link', copied: 'Link copied', close: 'Close', zipping: 'Preparing download…', zipfail: 'Download failed. Try “View on GitHub”.', offline: 'Not online yet',
     language: 'Language', more: 'More languages (Google Translate)…', moreNote: 'This opens plain through Google Translate, so Google sees this page. Continue?', content: 'Content', privacy: 'Privacy',
     privacyText: 'plain has no cookies, no ads and no tracking. Your theme, view and language are saved only in your own browser. Some projects use other services; each project says which below its buttons.',
@@ -339,7 +339,7 @@ window.PLAIN_MORE_LANGS = [
     document.documentElement.lang = lang;
     document.documentElement.dir = d._rtl ? 'rtl' : 'ltr';
     document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
-    $('q').placeholder = t('search');
+    $('q').placeholder = 'Search websites';
     $('dClose').setAttribute('aria-label', t('close'));
     $('pClose').setAttribute('aria-label', t('close'));
     $('lang').setAttribute('aria-label', t('language'));
