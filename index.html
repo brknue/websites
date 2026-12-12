@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<script src="/apps/intro/intro.js?v=3"></script>
+<script src="/apps/intro/intro.js?v=5"></script>
 <meta name="description" content="Explore interactive websites by CRB.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
@@ -70,7 +70,8 @@ footer button{background:none;border:0;padding:0;text-decoration:underline;curso
 @media (max-width:480px){header{gap:8px;flex-wrap:wrap}.right{gap:6px;flex-wrap:wrap;justify-content:flex-end}select{max-width:34vw}.navbtn{padding:0 10px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<link rel="stylesheet" href="/apps/crb.css?v=3">
+<link rel="stylesheet" href="/apps/crb.css?v=5">
+<script defer src="/apps/directory.js?v=1"></script>
 </head>
 <body>
 <div class="wrap">
@@ -92,7 +93,7 @@ footer button{background:none;border:0;padding:0;text-decoration:underline;curso
     </div>
   </header>
   <main>
-    <h1 class="vh">plain</h1>
+    <h1 class="crb-heading">Websites</h1>
     <label class="vh" for="q" >Search websites</label>
     <input class="search" id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search websites">
     <div class="bar">
@@ -105,7 +106,7 @@ footer button{background:none;border:0;padding:0;text-decoration:underline;curso
     <p class="empty" id="empty" hidden data-t="none">No project matches your search.</p>
   </main>
   <footer>
-    <span>plain</span>
+    <span>Websites</span>
     <span data-t="footer">Made by CRB with ChatGPT.</span>
     <button type="button" id="privacyBtn" data-t="privacy">Privacy</button>
     <a href="https://github.com/brknue/claude" rel="noopener">GitHub</a>
@@ -270,8 +271,8 @@ window.PLAIN_MORE_LANGS = [
 <script src="/Claude/plain/projects.js?v=ef67e6073e"></script>
 <script src="/Claude/plain/sections.js?v=1"></script>
 <script src="/Claude/plain/files.js?v=ef67e6073e"></script>
-<script>window.PLAIN_PROJECTS=[{id:'seltene-erden',name:'Seltene Erden',entry:'seltene-erden/index.html',open:'seltene-erden/',tags:['learning'],lang:'de',notes:['german'],desc:{de:'Interaktives 3D-Referat über Seltene Erden und Europas Abhängigkeit von China.',en:'Explore rare earths in a 3D smartphone and follow their supply chain to Europe.'}}]</script>
-<script>window.PLAIN_FILES={...window.PLAIN_FILES,'seltene-erden':{files:['seltene-erden/index.html'],bytes:1648464}}</script>
+<script>window.PLAIN_PROJECTS=[{id:'gamepulse',name:'GamePulse',entry:'/Claude/gamepulse/index.html',open:'/Claude/gamepulse/',section:'websites',tags:['explore'],lang:'en',notes:[],desc:{en:'Find console, PC, mobile and Roblox games in a searchable catalog.',tr:'Konsol, PC, mobil ve Roblox oyunlarını keşfet.',de:'Konsolen-, PC-, Mobil- und Roblox-Spiele entdecken.'}},{id:'seltene-erden',name:'Seltene Erden',entry:'seltene-erden/index.html',open:'seltene-erden/',tags:['learning'],lang:'de',notes:['german'],desc:{de:'Interaktives 3D-Referat über Seltene Erden und Europas Abhängigkeit von China.',en:'Explore rare earths in a 3D smartphone and follow their supply chain to Europe.'}}]</script>
+<script>window.PLAIN_FILES={...window.PLAIN_FILES,gamepulse:{"files":["gamepulse/README.md","gamepulse/catalog.html","gamepulse/index.html","gamepulse/track.html"],"bytes":21774},'seltene-erden':{files:['seltene-erden/index.html'],bytes:1648464}}</script>
 <script>/* plain — tiny ZIP writer (stored, no compression). Builds a .zip in the browser from same-site files. */
 (function () {
   var table = (function () { var t = new Uint32Array(256); for (var n = 0; n < 256; n++) { var c = n; for (var k = 0; k < 8; k++) c = c & 1 ? 0xEDB88320 ^ (c >>> 1) : c >>> 1; t[n] = c >>> 0; } return t; })();
@@ -349,7 +350,7 @@ window.PLAIN_MORE_LANGS = [
     document.documentElement.lang = lang;
     document.documentElement.dir = d._rtl ? 'rtl' : 'ltr';
     document.querySelectorAll('[data-t]').forEach(function (el) { el.textContent = t(el.getAttribute('data-t')); });
-    $('q').placeholder = 'Search websites';
+    $('q').placeholder = ({de:'Websites durchsuchen',tr:'Web sitesi ara',es:'Buscar sitios web',fr:'Rechercher un site'})[lang] || 'Search websites';
     $('dClose').setAttribute('aria-label', t('close'));
     $('pClose').setAttribute('aria-label', t('close'));
     $('lang').setAttribute('aria-label', t('language'));
@@ -391,7 +392,7 @@ window.PLAIN_MORE_LANGS = [
       return '<li class="item"><button type="button" data-id="' + esc(p.id) + '"><span class="name">' + esc(p.name) + '</span><span class="desc">' + esc(desc(p)) + '</span><span class="meta">' + esc(metaLine(p)) + '</span></button></li>';
     }).join('');
     $('empty').hidden = list.length > 0;
-    $('count').textContent = list.length === 1 ? t('count1') : t('count', { n: list.length });
+    $('count').textContent = list.length + ' / ' + P.length;
   }
 
   /* ---------- detail ---------- */
