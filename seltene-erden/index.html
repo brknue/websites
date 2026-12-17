@@ -573,7 +573,7 @@ if(automatic){
  if(t===1){journey=null;visited=-1}
 }
 let target=Math.min(stops[last],Math.max(0,scrollY)),dt=Math.min(60,Math.max(1,now-stamp));stamp=now
-if(automatic && dt>28 && dt<60) slowFrames++
+if((automatic || Math.abs(target-scrollPos)>1) && dt>28) slowFrames++
 else slowFrames=Math.max(0,slowFrames-1)
 if(slowFrames>=10 && renderer.getPixelRatio()>1){
   slowFrames=0
@@ -617,8 +617,8 @@ else base.scale.setScalar(1)
 
 globe.visible=world>.001;globe.scale.setScalar(Math.max(.001,Math.sqrt(world)*at([1,1,1,1,1,.92,1.12,.91,1.13,1.34,1.41,.94,1.2,.96,.8,1,1])))
 let lon=at([0,0,0,0,0,172,122.55,110,104,109.97,109.84,75,10.4,53,0,0,0]),lat=at([0,0,0,0,0,-4,-28.87,1,35,41.8,40.65,47,51,49,10,0,0])
-globe.rotation.set(lat*pi/180,-pi/2-lon*pi/180,0,'XYZ');earthMaps.drift=-.003*p
-earthMaps.focus.set(wave(4.5,5,5.1,5.55),wave(5.5,6,7.36,8.05),wave(7.36,8,8.14,8.6))
+globe.rotation.set(lat*pi/180,-pi/2-lon*pi/180,0,'XYZ');earthMaps.drift.value=-.003*p
+earthMaps.focus.value.set(wave(4.5,5,5.1,5.55),wave(5.5,6,7.36,8.05),wave(7.36,8,8.14,8.6))
 
 let routeP=ramp(7.13,7.98);route.visible=tip.visible=p>7.13&&p<8.7;route.geometry.setDrawRange(0,Math.floor(100*routeP)+1);tip.position.copy(path[Math.round(100*routeP)])
 let pin=$('#pin'),place=['Mount Weld','','China','Bayan Obo','Baotou','','Deutschland',''][active-6]
