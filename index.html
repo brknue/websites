@@ -94,6 +94,7 @@ footer button{background:none;border:0;padding:0;text-decoration:underline;curso
   </header>
   <main>
     <h1 class="crb-heading">Websites</h1>
+    <p style="display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px"><a class="navbtn" href="whatsnew/">🆕 What's new</a> <a class="navbtn" href="portfolio/">🗂️ Portfolio</a></p>
     <label class="vh" for="q" >Search websites</label>
     <input class="search" id="q" type="search" autocomplete="off" spellcheck="false" placeholder="Search websites">
     <div class="bar">
@@ -370,7 +371,7 @@ window.PLAIN_MORE_LANGS = [
   }
 
   /* ---------- view ---------- */
-  var view = store.get('view') === 'grid' ? 'grid' : 'list';
+  var view = (store.get('view') || (matchMedia('(min-width: 900px)').matches ? 'grid' : 'list')) === 'grid' ? 'grid' : 'list'; // grid by default on big screens
   function applyView() {
     document.body.classList.toggle('grid', view === 'grid');
     $('vList').setAttribute('aria-pressed', String(view === 'list'));
