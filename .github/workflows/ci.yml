@@ -1,0 +1,28 @@
+name: CI
+
+# Runs on every pull request and push to main, so a PR shows green or red before it is merged.
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Inline scripts of every page parse
+        run: |
+          node -e "
+          const fs = require('fs'), { execSync } = require('child_process'); let bad = 0, n = 0;
+          for (const f of execSync('git ls-files \"*.html\"').toString().split('\n').filter(Boolean))
+            for (const m of fs.readFileSync(f, 'utf8').matchAll(/<script>([\s\S]*?)<\/script>/g)) {
+              n++; try { new Function(m[1]); } catch (e) { console.error(f, e.message); bad++; }
+            }
+          console.log(n, 'scripts'); process.exit(bad ? 1 : 0);"
