@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<meta name="description" content="Headlines from 1,132 outlets, live, in 64 tabs and more than 30 languages. Newest first.">
+<title>Live news — CRB</title>
+<link rel="stylesheet" href="/apps/crb.css?v=5">
+<script>(function () { var t = null; try { t = localStorage.getItem('plain.theme'); } catch (e) {} document.documentElement.setAttribute('data-theme', t === 'light' ? 'light' : 'dark'); })();</script>
+<style>
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color:var(--fg)}
+a{color:inherit}button,input{font:inherit;color:inherit}
+[hidden]{display:none!important}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+.page{max-width:1080px;margin:0 auto;padding:16px max(16px,env(safe-area-inset-left)) 48px}
+.top{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 16px}
+h1{margin:4px 0 0;font-size:34px;line-height:1.15}
+#status{color:var(--mut)}#status[data-live=true]::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--acc);margin-right:7px}
+.lead{color:var(--mut);margin:4px 0 14px;max-width:70ch}
+.tools{display:flex;gap:8px;margin-bottom:14px}
+.tools input{flex:1;min-width:0;height:44px;padding:0 14px;border:1px solid var(--line);border-radius:10px;background:var(--surf)}
+.tools button,#more,#jump{height:44px;padding:0 16px;border:1px solid var(--line);border-radius:10px;background:var(--surf);cursor:pointer;white-space:nowrap}
+.tools button[aria-pressed=true],#jump{background:var(--btn);color:var(--btnfg);border-color:var(--btn);font-weight:650}
+#note{margin:-6px 0 14px;color:var(--acc)}
+
+#tabs h2{font-size:13px;font-weight:600;color:var(--mut);margin:14px 0 2px;padding:0 10px}
+#tabs a{display:flex;justify-content:space-between;gap:8px;padding:5px 10px;border-radius:8px;text-decoration:none;white-space:nowrap}
+#tabs a:hover{background:var(--hover)}
+#tabs a[aria-current]{background:var(--fg);color:var(--bg);font-weight:650}
+#tabs b{font-size:13px;font-weight:650;color:var(--acc);font-variant-numeric:tabular-nums}
+@media (min-width:860px){
+  .cols{display:grid;grid-template-columns:236px minmax(0,1fr);gap:28px;align-items:start}
+  #tabs{position:sticky;top:0;max-height:100dvh;overflow-y:auto;padding-bottom:16px;scrollbar-width:thin}
+}
+@media (max-width:859px){
+  #tabs{position:sticky;top:0;z-index:5;display:flex;gap:4px;overflow-x:auto;background:var(--bg);margin:0 -16px 8px;padding:8px 16px;border-bottom:1px solid var(--line);scrollbar-width:none}
+  #tabs section{display:contents}#tabs h2{display:none}
+  #tabs a{padding:9px 13px;background:var(--surf);border-radius:999px}
+}
+
+#list{list-style:none;margin:0;padding:0}
+#list li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:12px;padding:12px 0;border-top:1px solid var(--line)}
+/* a headline's age burns orange when it lands and cools to grey over ten minutes */
+#list time{font-size:17px;font-weight:700;line-height:1.35;text-align:right;font-variant-numeric:tabular-nums;color:color-mix(in srgb,var(--acc) var(--heat,0%),var(--mut))}
+#list .head{font-size:17px;font-weight:620;line-height:1.35;text-decoration:none;overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:4;overflow:hidden}
+#list .head:hover{text-decoration:underline;text-underline-offset:3px}#list .head:visited{color:var(--mut)}
+#list p{margin:2px 0 0;font-size:14.5px;color:var(--mut);overflow-wrap:anywhere;display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;overflow:hidden}
+#list .from{color:var(--fg);opacity:.85;text-decoration:none}#list .from:hover{text-decoration:underline;text-underline-offset:3px}
+#list details{margin:0;border:0;padding:0}#list summary{padding:8px 0}#list details p{display:block;margin:8px 0 0}#list details .head{display:block;font-size:15.5px;font-weight:500;color:var(--fg)}
+.fresh{animation:land 2.5s ease-out}@keyframes land{from{background:color-mix(in srgb,var(--acc) 26%,transparent)}}
+#jump{position:fixed;left:50%;bottom:max(20px,env(safe-area-inset-bottom));transform:translateX(-50%);z-index:6;border-radius:999px;box-shadow:var(--shadow)}
+#empty{color:var(--mut);padding:20px 0}#more{margin:16px 0}
+details{margin-top:28px;border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:14.5px}summary{cursor:pointer;color:var(--fg)}
+#sources{columns:200px;padding:0;margin:10px 0;list-style:none}#sources a{text-decoration:none}#sources a:hover{text-decoration:underline}#sources .down{color:var(--acc)}
+#view{color:var(--mut);margin:0 0 12px;max-width:70ch}
+@media (prefers-reduced-motion:reduce){.fresh{animation:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <a href="../">← Websites</a>
+  <div class="top"><h1>Live news</h1><span id="status" role="status">Connecting</span></div>
+  <p class="lead">Newest first, from 1,132 outlets on every side. Only “Most covered” is ranked, by how many outlets run a story.</p>
+  <div class="tools">
+    <input id="q" type="search" placeholder="Filter by word, e.g. election" aria-label="Filter headlines by word" autocomplete="off">
+    <button id="alerts" type="button" aria-pressed="false">Alert me</button>
+  </div>
+  <p id="note" role="status" hidden></p>
+  <div class="cols">
+    <nav id="tabs" aria-label="Topics"></nav>
+    <main>
+      <p id="view" hidden></p>
+      <ol id="list"></ol>
+      <p id="empty">Loading headlines</p>
+      <button id="more" type="button" hidden>Show older</button>
+      <details id="where">
+        <summary>Where this comes from</summary>
+        <p>Outlets marked “live” reach this page about a second after they post, through their own Bluesky accounts. Most of the others don’t let web pages read their feeds, so a scheduled job on GitHub reads them about every 15 minutes; those stories arrive later. A story lands in a tab by outlet and by the words in its headline, so a few end up in the wrong one.</p>
+        <p>Outlets under the EU broadcasting ban, such as RT and Sputnik, are left out. State media that aren’t banned are labelled. Pick a name to see only that outlet.</p>
+        <ul id="sources"></ul>
+      </details>
+    </main>
+  </div>
+  <button id="jump" type="button" hidden></button>
+</div>
+<noscript><p style="padding:16px">Live news needs JavaScript.</p></noscript>
+<script type="module" src="app.mjs"></script>
+</body>
+</html>
