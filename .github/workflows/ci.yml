@@ -27,4 +27,4 @@ jobs:
             }
           console.log(n, 'scripts'); process.exit(bad ? 1 : 0);"
       - name: Live news sources and sorting
-        run: node --check news/app.mjs && node news/test.mjs
+        run: node --check news/app.mjs && node --check news/relay.mjs && node news/test.mjs
