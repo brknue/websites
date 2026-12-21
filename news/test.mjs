@@ -1,5 +1,6 @@
 // node news/test.mjs
 import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
 import { SOURCES, TOPICS, fromPost, linkKey, parseFeed, topStories, topicsFor } from './sources.mjs';
 
 const ids = TOPICS.map(t => t[0]);
@@ -12,6 +13,10 @@ for (const s of SOURCES) {
   assert.doesNotMatch(s.at, /\b(rt\.com|rtarabic|sputnik\w*|ria\.ru|iz\.ru|rg\.ru|lenta\.ru|1tv\.\w+|vesti\.ru|ntv\.ru|ren\.tv|tsargrad|tvzvezda|eadaily|news-front|southfront|strategic-culture|rubaltic|fondsk|katehon|voiceofeurope)\b/i, `${s.name} is under the EU ban`);
 }
 for (const id of ids) if (!['all', 'top', 'breaking'].includes(id)) assert.ok(SOURCES.some(s => s.topics.includes(id)), `${id} has no source`);
+
+const page = readFileSync(new URL('index.html', import.meta.url), 'utf8'), outlets = new Set(SOURCES.map(s => s.name)).size.toLocaleString('en');
+assert.equal(page.split(`${outlets} outlets`).length, 3, `index.html should say ${outlets} outlets, twice`);
+assert.ok(page.includes(`${ids.length} tabs`), `index.html should say ${ids.length} tabs`);
 
 const wire = { name: 'Wire', at: 'did:plc:x', topics: ['world'] };
 const tabs = (text, s = wire) => [...topicsFor(s, text)].sort().join(' ');

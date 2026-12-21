@@ -116,6 +116,8 @@ async function pollRelay(file) {
       add(found.slice(i, i + 40).flatMap(([url, items]) => items.map(([title, sub, link, time]) => ({ source: byFeed.get(url), title, sub, link, time }))));
       await new Promise(done => setTimeout(done)); // let the page breathe between batches
     }
+    topDrawn = 0;
+    drawSoon();
     for (const [url] of found) if (!byFeed.get(url).direct) byFeed.get(url).down = failed.includes(url);
   } catch { state.asked = Date.now() - 24e4; } // again in a minute
 }
@@ -158,7 +160,7 @@ function draw(force) {
     a.lastChild.title = n ? `${n} new` : '';
   }
   // the ranking would jump around with every arrival, and close what you have open
-  if (tab === 'top' && !force && (Date.now() - topDrawn < 3e4 || $('list').querySelector('details[open]'))) return;
+  if (tab === 'top' && !force && shown.length && (Date.now() - topDrawn < 3e4 || $('list').querySelector('details[open]'))) return;
   // don't move the list under someone who is reading further down
   if (!force && scrollY > $('list').offsetTop + 200 && shown.length) {
     $('jump').hidden = !held;

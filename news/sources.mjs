@@ -786,12 +786,10 @@ National Post | https://nationalpost.com/feed/ | americas
 The Gateway Pundit | https://www.thegatewaypundit.com/feed/ | politics us
 PJ Media | https://pjmedia.com/feed | politics us
 The Post Millennial | https://thepostmillennial.com/index.rss | politics us
-The Critic | https://thecritic.co.uk/feed/ | politics uk
 The Dispatch | https://thedispatch.com/feed/ | politics us
 The Korea Times | https://www.koreatimes.co.kr/www/rss/rss.xml | asia
 Morning Star | https://morningstaronline.co.uk/rss.xml | politics uk
 Notes from Poland | https://notesfrompoland.com/feed/ | europe
-The Herald Zimbabwe (state-owned) | https://www.herald.co.zw/feed/ | africa
 World Socialist Web Site | https://www.wsws.org/en/rss.xml | politics world
 Buenos Aires Herald | https://buenosairesherald.com/feed | americas
 Economic Times | https://economictimes.indiatimes.com/rssfeedstopstories.cms | business asia
@@ -861,7 +859,6 @@ RTP | https://www.rtp.pt/noticias/rss | pt
 AD | https://www.ad.nl/home/rss.xml | nl
 TVN24 | https://tvn24.pl/najnowsze.xml | pl
 Het Laatste Nieuws | https://www.hln.be/home/rss.xml | nl
-Do Rzeczy | https://dorzeczy.pl/feed | pl
 Expressen | https://feeds.expressen.se/nyheter/ | nordic
 DR | https://www.dr.dk/nyheder/service/feeds/senestenyt | nordic
 Tichys Einblick | https://www.tichyseinblick.de/feed/ | de
@@ -1070,7 +1067,6 @@ IOL | https://www.iol.co.za/rss | africa
 eNCA | https://www.enca.com/rss.xml | africa
 News24 | https://www.news24.com/rss | africa
 Euro Weekly News | https://www.euroweeklynews.com/feed/ | europe
-FlightGlobal | https://www.flightglobal.com/rss | travel
 Stuff | https://www.stuff.co.nz/rss | asia
 New Statesman | https://www.newstatesman.com/rss | politics uk
 OC Media | https://oc-media.org/rss | europe
@@ -1088,10 +1084,8 @@ Motorsport.com | https://www.motorsport.com/rss/all/news/ | sports cars
 Eater | https://www.eater.com/rss/index.xml | food
 Dexerto | https://www.dexerto.com/feed/ | games
 GamesRadar | https://www.gamesradar.com/rss/ | games
-MercoPress | https://mercopress.com/rss | americas
 The Federalist | https://thefederalist.com/feed/ | politics us
 Washington Examiner | https://www.washingtonexaminer.com/feed/ | politics us
-The Washington Times | https://www.washingtontimes.com/rss/headlines/news/politics/ | politics us
 Cointelegraph | https://cointelegraph.com/rss | crypto
 ZeroHedge | https://www.zerohedge.com/fullrss2.xml | business politics
 TIME | https://time.com/feed/ | us world
@@ -1123,9 +1117,7 @@ NDTV | https://feeds.feedburner.com/ndtvnews-top-stories | asia
 The Conversation | https://theconversation.com/global/home-page.atom | world science
 PlayStation Blog | https://blog.playstation.com/feed/ | games
 The Times of India | https://timesofindia.indiatimes.com/rssfeedstopstories.cms | asia
-The Indian Express | https://indianexpress.com/section/sports/feed/ | sports
 Focusing on Wildlife | https://focusingonwildlife.com/news/feed/ | climate
-The Architect's Newspaper | https://archpaper.com/feed | style
 Designboom | https://www.designboom.com/design/feed | style | direct
 ArchDaily | https://www.archdaily.com/feed.xml | style
 Book Riot | https://bookriot.com/feed/ | books
@@ -1152,7 +1144,6 @@ Consequence | https://consequenceofsound.net/feed | music
 Entrepreneur | https://feeds.feedburner.com/entrepreneur/latest | business
 Slashdot | https://rss.slashdot.org/Slashdot/slashdotMain | tech
 Lifehacker | https://lifehacker.com/rss | tech
-Sportskeeda | https://www.sportskeeda.com/feed | sports
 TVLine | https://tvline.com/feed/ | screen
 Bleeding Cool | https://www.bleedingcool.com/tv/feed/ | screen games
 Plant Based News | https://plantbasednews.org/?feed=rss | food
@@ -1168,12 +1159,10 @@ All Israel News | https://allisraelnews.com/feed/atom | mideast
 Game Rant | https://gamerant.com/feed | games
 Pocket Gamer | https://www.pocketgamer.com/rss | games
 Wargamer | https://www.wargamer.com/mainrss.xml | games
-VideoGamer | https://www.videogamer.com/rss | games
 Linuxiac | https://linuxiac.com/feed/ | tech
 The Cradle | https://thecradle.co/feed | mideast
 News.mn | https://news.mn/en/feed/ | asia
 Al-Monitor | https://www.al-monitor.com/rss | mideast
-Global New Light of Myanmar (state media) | https://www.gnlm.com.mm/feed/rss/ | asia
 Syria Daily News | https://syriadailynews.com/rss | ar
 Quds News Network | https://qudsn.co/rss | ar
 Blesk | https://www.blesk.cz/rss | cs
@@ -1196,7 +1185,6 @@ Mein-MMO | https://mein-mmo.de/feed/ | de | direct
 Sportime | https://sportime.gr/feed | el
 Enikos | https://www.enikos.gr/feed/ | el
 El Siglo de Torreón | https://www.elsiglodetorreon.com.mx/index.xml | es
-Debate | https://www.debate.com.mx/rss/feed.xml | es
 El Informador | https://www.informador.mx/rss/ultimas-noticias.xml | es | direct
 Reforma | https://www.reforma.com/rss/portada.xml | es
 24 Horas | https://www.24-horas.mx/feed/ | es
@@ -1227,12 +1215,9 @@ Dainik Bhaskar | https://www.bhaskar.com/rss-feed/1061/ | hi
 Prabhat Khabar | https://www.prabhatkhabar.com/feed/ | hi
 Onlinekhabar | https://www.onlinekhabar.com/rss | ne
 Ratopati | https://ratopati.com/feed/ | ne
-DC Nepal | https://www.dcnepal.com/rss | ne
 Lokpath | https://www.lokpath.com/rss | ne
 Artha Sarokar | https://arthasarokar.com/rss | ne
-Karobar Daily | https://www.karobardaily.com/rss | ne
 Telex | https://telex.hu/rss | hu | direct
-Tribunnews | https://www.tribunnews.com/rss | id
 Republika | https://www.republika.co.id/rss/ | id
 Internazionale | https://www.internazionale.it/sitemaps/rss.xml | it
 Il Mattino | https://www.ilmattino.it/?sez=XML&args&p=search&args[box]=Home&limit=20&layout=rss | it
@@ -1252,7 +1237,6 @@ RMF24 | https://www.rmf24.pl/feed | pl
 Rzeczpospolita | https://www.rp.pl/rss/1019 | pl
 Newsweek Polska | https://www.newsweek.pl/rss.xml | pl
 Jornal de Brasília | https://jornaldebrasilia.com.br/feed/ | pt
-O Antagonista | https://oantagonista.uol.com.br/rss | pt
 IstoÉ | https://istoe.com.br/rss | pt
 Estado de Minas | https://www.em.com.br/feed/ | pt | direct
 CNN Brasil | https://www.cnnbrasil.com.br/rss | pt
@@ -1280,7 +1264,6 @@ Milliyet | https://www.milliyet.com.tr/rss/rssnew/sondakikarss.xml | tr
 Habertürk | https://www.haberturk.com/rss | tr
 TSN | https://tsn.ua/rss/full.rss | ua
 Gazeta.ua | https://gazeta.ua/rss | ua
-Espreso | https://espreso.tv/rss | ua
 Censor.net | https://censor.net.ua/includes/news_ru.xml | ua
 Obozrevatel | https://www.obozrevatel.com/ukr/out/rss/lastnews.xml | ua | direct
 Sud.ua | https://sud.ua/rss/rss_news.xml | ua
