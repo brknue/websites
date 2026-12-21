@@ -1118,13 +1118,13 @@ The Conversation | https://theconversation.com/global/home-page.atom | world sci
 PlayStation Blog | https://blog.playstation.com/feed/ | games
 The Times of India | https://timesofindia.indiatimes.com/rssfeedstopstories.cms | asia
 Focusing on Wildlife | https://focusingonwildlife.com/news/feed/ | climate
-Designboom | https://www.designboom.com/design/feed | style | direct
+Designboom | https://www.designboom.com/design/feed/ | style | direct
 ArchDaily | https://www.archdaily.com/feed.xml | style
 Book Riot | https://bookriot.com/feed/ | books
 Seeking Alpha | https://seekingalpha.com/market_currents.xml | business
 Carscoops | https://www.carscoops.com/feed/ | cars
 BMWBlog | https://feeds.feedburner.com/BmwBlog | cars
-The Truth About Cars | https://www.thetruthaboutcars.com/feed/ | cars | direct
+The Truth About Cars | https://www.thetruthaboutcars.com/rss/feed/all | cars | direct
 ESPNcricinfo | https://www.espncricinfo.com/rss/content/story/feeds/0.xml | sports
 Wisden | https://www.wisden.com/feed | sports
 CryptoPotato | https://cryptopotato.com/feed/ | crypto | direct
