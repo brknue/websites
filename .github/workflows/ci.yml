@@ -26,3 +26,5 @@ jobs:
               n++; try { new Function(m[1]); } catch (e) { console.error(f, e.message); bad++; }
             }
           console.log(n, 'scripts'); process.exit(bad ? 1 : 0);"
+      - name: Live news sources and sorting
+        run: node --check news/app.mjs && node news/test.mjs
