@@ -997,7 +997,7 @@ BBC Japanese | https://feeds.bbci.co.uk/japanese/rss.xml | ja
 RÚV | https://www.ruv.is/rss/frettir | nordic
 DW Russian | https://rss.dw.com/xml/rss-ru-all | ru | direct
 BBC Korean | https://feeds.bbci.co.uk/korean/rss.xml | ko
-CNN Arabic | https://arabic.cnn.com/api/v1/rss/rss.xml | ar | direct
+CNN Arabic | https://arabic.cnn.com/api/v1/rss/rss.xml | ar
 Al Jazeera Arabic | https://www.aljazeera.net/aljazeerarss/a7c186be-1baa-4bd4-9d80-a84db769f779/73d0e1b4-532f-45ef-b135-bfdff8b8cab9 | ar
 Asharq Al-Awsat | https://aawsat.com/feed | ar
 De Telegraaf | https://www.telegraaf.nl/rss | nl
@@ -1148,7 +1148,7 @@ The Escapist | https://www.escapistmagazine.com/feed/ | games
 Yanko Design | https://feeds.feedburner.com/yankodesign | style
 ComingSoon | https://www.comingsoon.net/feed | screen
 FirstShowing | https://www.firstshowing.net/feed/ | screen
-Consequence | https://consequenceofsound.net/feed | music | direct
+Consequence | https://consequenceofsound.net/feed | music
 Entrepreneur | https://feeds.feedburner.com/entrepreneur/latest | business
 Slashdot | https://rss.slashdot.org/Slashdot/slashdotMain | tech
 Lifehacker | https://lifehacker.com/rss | tech
@@ -1200,7 +1200,7 @@ Debate | https://www.debate.com.mx/rss/feed.xml | es
 El Informador | https://www.informador.mx/rss/ultimas-noticias.xml | es | direct
 Reforma | https://www.reforma.com/rss/portada.xml | es
 24 Horas | https://www.24-horas.mx/feed/ | es
-Vanguardia MX | https://vanguardia.com.mx/rss.xml | es | direct
+Vanguardia MX | https://vanguardia.com.mx/rss.xml | es
 HuffPost España | https://www.huffingtonpost.es/feeds/index.xml | es
 Clarín | https://www.clarin.com/rss | es
 Perfil | https://www.perfil.com/feed/ | es
@@ -1244,7 +1244,7 @@ Open | https://www.open.online/feed/ | it
 Multiplayer.it | https://multiplayer.it/feed/rss/homepage | it
 CNN Japan | https://feeds.cnn.co.jp/rss/cnn/cnn.rdf | ja
 BRUZZ | https://www.bruzz.be/rss.xml | nl | direct
-Dagsavisen | https://www.dagsavisen.no/rss | nordic | direct
+Dagsavisen | https://www.dagsavisen.no/rss | nordic
 Gamer.no | https://www.gamer.no/feeds/general.xml | nordic
 Bergensavisen | https://www.ba.no/service/rss | nordic
 NRK | https://www.nrk.no/toppsaker.rss | nordic | direct
@@ -1262,7 +1262,7 @@ TugaTech | https://rss.tugatech.com.pt/ | pt | direct
 Pagina de Media | https://www.paginademedia.ro/feed | ro
 ActiveNews | https://www.activenews.ro/rss | ro
 Gazeta.ru | https://www.gazeta.ru/export/rss/first.xml | ru | direct
-Kommersant | https://www.kommersant.ru/RSS/main.xml | ru | direct
+Kommersant | https://www.kommersant.ru/RSS/main.xml | ru
 Moskovsky Komsomolets | https://www.mk.ru/rss/index.xml | ru
 NV | https://nv.ua/rss/all.xml | ru
 UNIAN | https://rss.unian.net/site/news_rus.rss | ru | direct

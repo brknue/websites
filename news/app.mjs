@@ -116,7 +116,7 @@ async function pollRelay(file) {
       add(found.slice(i, i + 40).flatMap(([url, items]) => items.map(([title, sub, link, time]) => ({ source: byFeed.get(url), title, sub, link, time }))));
       await new Promise(done => setTimeout(done)); // let the page breathe between batches
     }
-    for (const [url] of found) byFeed.get(url).down = failed.includes(url);
+    for (const [url] of found) if (!byFeed.get(url).direct) byFeed.get(url).down = failed.includes(url);
   } catch { state.asked = Date.now() - 24e4; } // again in a minute
 }
 
